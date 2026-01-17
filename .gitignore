@@ -1,0 +1,6 @@
+.venv/
+datos/
+modelos/
+resultados_eda/
+resultados_modelos/
+.env
