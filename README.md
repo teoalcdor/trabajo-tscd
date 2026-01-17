@@ -170,5 +170,6 @@ Puedes cambiar estos parámetros a placer.
 ## ⚙️ Variables de Entorno
 
 Copia el archivo `.env.example` a `.env` y configura las variables necesarias:
----
+
+
 
