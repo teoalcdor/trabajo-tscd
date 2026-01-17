@@ -142,7 +142,7 @@ El proyecto utiliza Neo4j como base de datos de grafos. A continuación se muest
 docker run \
     --publish=7474:7474 --publish=7687:7687 \
     --env NEO4J_AUTH=neo4j/your_password \
-    neo4j:2025.12.1
+    neo4j:5.26
 ```
 
 ### En Windows (PowerShell)
@@ -151,7 +151,7 @@ docker run \
 docker run `
     --publish=7474:7474 --publish=7687:7687 `
     --env NEO4J_AUTH=neo4j/your_password `
-    neo4j:2025.12.1
+    neo4j:5.26
 ```
 
 ### Acceder a Neo4j
@@ -171,3 +171,4 @@ Puedes cambiar estos parámetros a placer.
 
 Copia el archivo `.env.example` a `.env` y configura las variables necesarias:
 ---
+
